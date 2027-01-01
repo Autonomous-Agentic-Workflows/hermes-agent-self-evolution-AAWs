@@ -1,3 +1,5 @@
+> Fork of [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution). The upstream README follows unchanged.
+
 # Hermes Agent Self-Evolution
 
 <img align="right" width="310" src="docs/assets/self-evolution.webp" alt="Hermes Agent Self-Evolution by Nous Research: propose, test, compare">
